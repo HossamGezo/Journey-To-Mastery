@@ -1,0 +1,15 @@
+# Node.js & TypeScript
+node_modules/
+dist/
+*.log
+
+# C++ Executables & Object files
+*.out
+*.exe
+*.o
+*.obj
+*.bin
+
+# Extensions & OS
+.cph/
+.DS_Store

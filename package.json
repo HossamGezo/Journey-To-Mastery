@@ -1,0 +1,41 @@
+{
+  "name": "journey-to-mastery",
+  "version": "1.0.0",
+  "description": "My journey from basics to mastery in Problem Solving. Tackling Codeforces (C++ & Node.js) and LeetCode (C++ & TypeScript) to master Data Structures & Algorithms for Frontend & FAANG interviews.",
+  "homepage": "https://github.com/HossamGezo/Journey-To-Mastery#readme",
+  "bugs": {
+    "url": "https://github.com/HossamGezo/Journey-To-Mastery/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HossamGezo/Journey-To-Mastery.git"
+  },
+  "license": "MIT",
+  "author": "Hossam Gouda",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "tree": "tree -I 'node_modules|dist'"
+  },
+  "keywords": [
+    "problem-solving",
+    "competitive-programming",
+    "algorithms",
+    "data-structures",
+    "cpp",
+    "nodejs",
+    "typescript",
+    "codeforces",
+    "leetcode",
+    "interview-prep",
+    "icpc-benha-level-1-2025-2026",
+    "assiut-university-training-newcomers",
+    "technical-interview-prep"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
